@@ -4143,7 +4143,7 @@
                         "chest_opened_img": "images/items/GreyChest.png",
                         "chest_unopened_img": "images/items/Chest.png",
                         "clear_as_group": false,
-                        "access_rules":[ "AFeather", "RRibbon" ]
+                        "access_rules":[ "AFeather, RRibbon" ]
                     }
                 ]
             },
@@ -8803,8 +8803,8 @@
                         "chest_unopened_img": "images/items/HP.png",
                         "clear_as_group": false,
                         "access_rules":[
-                            "BBubbleMale, AFeather",
-                            "BBubbleMale, RRibbon",
+                            "BBubbleFemale, AFeather",
+                            "BBubbleFemale, RRibbon",
                             "BBubble, AFeather",
                             "BBubble, RRibbon",
                             "AFeather, RRibbon"
