@@ -1,6 +1,12 @@
 {
 	"versions": [
 		{
+			"package_version": "2.2.2",
+			"download_url": "https://github.com/SomeLazyGamer/flipwitch_tracker/releases/download/2.2.2/FlipWitch_Tracker_SLG_2.2.2.zip",
+			"sha256": "d614ab674e11402f8bc9f614d8b8c773d05933b7178f88e5491553009ce950cc",
+			"changelog": ["2 minor logic fixes"]
+		},
+		{
 			"package_version": "2.2.1",
 			"download_url": "https://github.com/SomeLazyGamer/flipwitch_tracker/releases/download/2.2.1/FlipWitch_Tracker_SLG_2.2.1.zip",
 			"sha256": "be998ffd8ad1523be76ebcea425db2bdf97a982f9c3c45aae019bcda03c2f098",
